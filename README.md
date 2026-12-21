@@ -219,15 +219,47 @@ Relevant areas:
 
 ---
 
+
 ## GitHub Statistics
 
+### Contribution History
+
+| Year | Contributions |
+|:---:|:---:|
+| 2024 | 23 |
+| 2025 | 113 |
+| 2026 (as of December 21) | 136 |
+| **Total** | **272** |
+
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kishormaity&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kishormaity&layout=compact&theme=transparent&hide_border=true" alt="Most used languages"/>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api?username=kishormaity&show_icons=true&include_all_commits=true&hide_rank=true&theme=github_dark&custom_title=Public%20Repository%20Statistics"
+    />
+    <img
+      width="48%"
+      src="https://github-readme-stats.vercel.app/api?username=kishormaity&show_icons=true&include_all_commits=true&hide_rank=true&theme=default&custom_title=Public%20Repository%20Statistics"
+      alt="GitHub Statistics"
+    />
+  </picture>
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kishormaity&layout=compact&langs_count=6&theme=github_dark"
+    />
+    <img
+      width="48%"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=kishormaity&layout=compact&langs_count=6&theme=default"
+      alt="Most Used Languages"
+    />
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=kishormaity&theme=transparent&hide_border=true" alt="GitHub contribution streak"/>
+  <a href="https://github.com/kishormaity">
+    View Full Contribution History
+  </a>
 </p>
 
 ---

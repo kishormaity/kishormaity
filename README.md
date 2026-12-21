@@ -1,13 +1,248 @@
-# 💫 About Me:
-👋 Hi, I'm Kishor Maity<br><br>I'm a B.Tech CSE student at BIT Mesra (2023–2027), specializing in Artificial Intelligence, Machine Learning, and Large Language Models. My work focuses on building intelligent systems—ranging from AI-driven customer support, LLM-based assistants, and document-QA agents, to deepfake detection and cybersecurity research with ML/DL. <br><br>I am currently conducting research under Prof. Pravas Ranjan Bal, focusing on AI-driven cybersecurity, including anomaly/threat detection, deepfake detection, CNN-based architectures, transfer learning, and robust ML model design. <br><br>I have experience working with LLMs, LangChain, FAISS, PyTorch, TensorFlow, OpenCV, and modern AI pipelines. I’ve contributed to impactful projects at IIT Guwahati and ongoing research on AI-based anomaly/threat detection and deepfake analysis. <br><br>I love exploring LLM applications, vector search, model robustness, prompt engineering, and deep learning, and I enjoy turning complex AI ideas into practical, impactful solutions.
 
+<h1 align="center">Hi, I'm Kishor Maity</h1>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kishor-maity/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kishormaity2004@gmail.com) 
+<h3 align="center">
+AI/ML & LLM Engineering | Agentic AI | Software Development
+</h3>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![FFmpeg](https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=for-the-badge&labelColor=171717&logoColor=5cb85c) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=kishormaity&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=kishormaity&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=kishormaity&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center">
+  <a href="https://kishor-maity-portfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/kishor-maity/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:kishormaity2004@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
+
+---
+
+## About Me
+
+I am a Computer Science and Engineering undergraduate at Birla Institute of Technology, Mesra, with a strong interest in Artificial Intelligence, Machine Learning, Large Language Models and Software Engineering.
+
+I build intelligent applications with a focus on reliability, scalability, maintainability and practical usability. My experience spans agentic AI, retrieval-augmented generation, backend development, workflow automation and deep learning research.
+
+- Currently exploring advanced LLM systems, multi-agent architectures and MLOps.
+- Experienced in building RAG pipelines, MCP integrations and AI-powered applications.
+- Interested in AI system reliability, model evaluation and backend engineering.
+- Open to AI/ML, LLM Engineering and Software Engineering opportunities.
+
+---
+
+## Featured Projects
+
+### AI Travel Agent - Multi-Agent Orchestration System
+
+A modular, multi-agent AI system that assists users with travel planning through specialized agents and external tool integrations.
+
+- Built supervisor-driven orchestration using LangGraph.
+- Integrated external travel data providers through Model Context Protocol (MCP).
+- Implemented state management, execution planning, task delegation and dynamic replanning.
+- Developed FastAPI endpoints with real-time streaming responses.
+- Implemented session isolation, concurrency controls, authentication, rate limiting and regression testing.
+
+**Tech Stack:** Python, LangGraph, LangChain, MCP, FastAPI, Redis, Pydantic
+
+[View Repository](https://github.com/kishormaity/Travel_Agent)
+
+### Google Drive Semantic Search - Advanced RAG
+
+An AI-powered document search and question-answering application that enables users to discover relevant information from Google Drive documents.
+
+- Implemented hybrid retrieval and adaptive query routing.
+- Developed grounded responses with source citations.
+- Integrated multiple LLM providers with fallback mechanisms.
+- Implemented authentication, retrieval evaluation and abstention for unsupported queries.
+
+**Tech Stack:** Python, Next.js, RAG, Vector Search, Gemini, Groq
+
+[View Repository](https://github.com/kishormaity/google-drive-semantic-search)
+
+### Mental Wellness Chatbot - AI & Automation Internship
+
+A RAG-powered conversational system designed to provide educational mental wellness support using trusted knowledge sources.
+
+- Built a knowledge base using more than 60 trusted sources.
+- Implemented semantic retrieval using PostgreSQL and pgvector.
+- Developed hybrid keyword-based and embedding-based crisis detection.
+- Integrated structured escalation workflows for high-risk conversations.
+
+**Tech Stack:** Python, FastAPI, LangChain, PostgreSQL, pgvector, Supabase
+
+### Training Wheels - AI-Powered E-Learning Platform
+
+A full-stack educational platform offering AI-assisted interview preparation, personalized learning roadmaps and progress tracking.
+
+- Developed responsive frontend components and backend integrations.
+- Implemented authentication and REST API endpoints.
+- Automated application workflows using n8n.
+
+**Tech Stack:** Next.js, React, TypeScript, Firebase, NextAuth, n8n
+
+---
+
+## Technical Skills
+
+### Programming Languages
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logoColor=white)
+
+### Artificial Intelligence & Machine Learning
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+
+### Generative AI & LLM Engineering
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-2563EB?style=flat-square)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-334155?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-2563EB?style=flat-square)
+![LLMs](https://img.shields.io/badge/LLMs-475569?style=flat-square)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-0891B2?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+
+### Backend & Frontend Development
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![REST API](https://img.shields.io/badge/REST_APIs-2563EB?style=flat-square)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+
+### Databases & Vector Search
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square)
+![FAISS](https://img.shields.io/badge/FAISS-0467DF?style=flat-square)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+
+### Development & Automation Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
+
+---
+
+## Experience
+
+### AI & Automation Intern
+
+- Developed LLM-powered applications and RAG-based conversational systems.
+- Worked on semantic search, vector databases and workflow automation.
+- Implemented safety-oriented classification and escalation pipelines.
+
+### Research Intern - COIR MedTech, KIIT
+
+**December 2025 - January 2026**
+
+- Contributed to research within an interdisciplinary MedTech environment.
+
+### Undergraduate Researcher - AI & Cybersecurity, BIT Mesra
+
+**December 2025 - May 2026**
+
+- Explored machine learning approaches for network anomaly detection.
+- Worked on deepfake detection using CNN-based architectures and transfer learning.
+- Investigated adversarial training and model robustness.
+
+### Freelance Full Stack Developer
+
+- Contributed to the development of an AI-enabled e-learning platform.
+- Worked across frontend development, backend integration, authentication and automation.
+
+---
+
+## Education
+
+**Birla Institute of Technology, Mesra**
+
+Bachelor of Technology in Computer Science and Engineering
+
+**Duration:** 2023 - 2027  
+**CGPA:** 8.41/10
+
+Relevant areas:
+
+- Data Structures and Algorithms
+- Object-Oriented Programming
+- Database Management Systems
+- Operating Systems
+- Computer Networks
+- Artificial Intelligence and Machine Learning
+
+---
+
+## Leadership & Achievements
+
+- **President, IEEE Student Branch - BIT Mesra**  
+  August 2025 - August 2026  
+  Led a team of more than 30 members and coordinated technical workshops, hackathons and outreach initiatives.
+
+- **Secretary General, Photographic Society - BIT Mesra**  
+  August 2025 - August 2026  
+  Managed student activities, team coordination and organizational initiatives.
+
+- Undergraduate research experience in Artificial Intelligence and Cybersecurity.
+
+- Hands-on experience developing full-stack and AI-powered applications through internships, freelance work and independent projects.
+
+---
+
+## Research & Engineering Interests
+
+- Large Language Models and Generative AI
+- Agentic AI and Multi-Agent Systems
+- Retrieval-Augmented Generation
+- Model Context Protocol and Tool Integration
+- AI Evaluation, Reliability and Safety
+- Deep Learning and Computer Vision
+- Cloud Computing and MLOps
+- Scalable Backend Architecture
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kishormaity&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kishormaity&layout=compact&theme=transparent&hide_border=true" alt="Most used languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=kishormaity&theme=transparent&hide_border=true" alt="GitHub contribution streak"/>
+</p>
+
+---
+
+## Let's Connect
+
+I am open to internships, entry-level engineering roles, research collaborations and opportunities to build meaningful AI-powered products.
+
+- **Portfolio:** [kishor-maity-portfolio.netlify.app](https://kishor-maity-portfolio.netlify.app/)
+- **LinkedIn:** [Kishor Maity](https://www.linkedin.com/in/kishor-maity/)
+- **Email:** [kishormaity2004@gmail.com](mailto:kishormaity2004@gmail.com)
+- **GitHub:** [kishormaity](https://github.com/kishormaity)
+
+---
+
+<p align="center">
+  Building reliable AI systems that solve real-world problems.
+</p>

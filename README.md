@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi, I'm Kishor Maity</h1>
 
 <h3 align="center">
@@ -219,7 +218,6 @@ Relevant areas:
 
 ---
 
-
 ## GitHub Statistics
 
 ### Contribution History
@@ -231,35 +229,24 @@ Relevant areas:
 | 2026 (as of December 21) | 136 |
 | **Total** | **272** |
 
+*Contribution snapshot as of December 21, 2026. The 2026 figure is the displayed rolling one-year count; December 2025 showed no activity.*
+
 <p align="center">
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://github-readme-stats.vercel.app/api?username=kishormaity&show_icons=true&include_all_commits=true&hide_rank=true&theme=github_dark&custom_title=Public%20Repository%20Statistics"
+      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kishormaity&layout=compact&langs_count=6&hide=Jupyter%20Notebook,PowerShell&theme=github_dark&border_color=30363D"
     />
     <img
-      width="48%"
-      src="https://github-readme-stats.vercel.app/api?username=kishormaity&show_icons=true&include_all_commits=true&hide_rank=true&theme=default&custom_title=Public%20Repository%20Statistics"
-      alt="GitHub Statistics"
-    />
-  </picture>
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kishormaity&layout=compact&langs_count=6&theme=github_dark"
-    />
-    <img
-      width="48%"
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=kishormaity&layout=compact&langs_count=6&theme=default"
+      width="60%"
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=kishormaity&layout=compact&langs_count=6&hide=Jupyter%20Notebook,PowerShell&theme=default"
       alt="Most Used Languages"
     />
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/kishormaity">
-    View Full Contribution History
-  </a>
+  <a href="https://github.com/kishormaity">View Full Contribution History</a>
 </p>
 
 ---

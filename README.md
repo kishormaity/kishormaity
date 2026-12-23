@@ -25,27 +25,29 @@ I am a Computer Science and Engineering undergraduate at Birla Institute of Tech
 I build intelligent applications with a focus on reliability, scalability, maintainability and practical usability. My experience spans agentic AI, retrieval-augmented generation, backend development, workflow automation and deep learning research.
 
 - Currently exploring advanced LLM systems, multi-agent architectures and MLOps.
-- Experienced in building RAG pipelines, MCP integrations and AI-powered applications.
-- Interested in AI system reliability, model evaluation and backend engineering.
+- Experienced in developing RAG pipelines, MCP integrations and AI-powered applications.
+- Interested in AI system reliability, model evaluation and scalable backend engineering.
 - Open to AI/ML, LLM Engineering and Software Engineering opportunities.
 
 ---
 
 ## Featured Projects
 
-### AI Travel Agent - Multi-Agent Orchestration System
+### Wayfarer AI - Multi-Agent Travel Planning System
 
-A modular, multi-agent AI system that assists users with travel planning through specialized agents and external tool integrations.
+A full-stack AI-powered travel planning platform that uses specialized agents, LangGraph orchestration and Model Context Protocol (MCP) integrations to generate personalized travel itineraries.
 
-- Built supervisor-driven orchestration using LangGraph.
-- Integrated external travel data providers through Model Context Protocol (MCP).
-- Implemented state management, execution planning, task delegation and dynamic replanning.
-- Developed FastAPI endpoints with real-time streaming responses.
-- Implemented session isolation, concurrency controls, authentication, rate limiting and regression testing.
+- Developed a supervisor-driven multi-agent architecture using LangGraph for task planning, delegation and coordinated execution.
+- Integrated external travel data providers through MCP for flight searches, hotel recommendations, attractions and destination information.
+- Implemented concurrent specialist-agent execution, dynamic replanning and structured result aggregation.
+- Developed provider fallback mechanisms, response validation and failure handling for external tool integrations.
+- Built a personalized travel planning workflow supporting traveller preferences, cabin classes, flight stops, travel dates and budget constraints.
+- Developed a FastAPI backend and a responsive Next.js frontend for presenting flight options, accommodation recommendations, itineraries and budget breakdowns.
+- Deployed the frontend on Vercel and backend on Render.
 
-**Tech Stack:** Python, LangGraph, LangChain, MCP, FastAPI, Redis, Pydantic
+**Tech Stack:** Python, LangGraph, LangChain, MCP, Groq, FastAPI, Pydantic, Next.js, React, TypeScript
 
-[View Repository](https://github.com/kishormaity/Travel_Agent)
+[View Repository](https://github.com/kishormaity/Travel_Agent) | [Live Demo](https://travel-agent-six-tau.vercel.app/)
 
 ### Google Drive Semantic Search - Advanced RAG
 
@@ -111,6 +113,7 @@ A full-stack educational platform offering AI-assisted interview preparation, pe
 ![LLMs](https://img.shields.io/badge/LLMs-475569?style=flat-square)
 ![Agentic AI](https://img.shields.io/badge/Agentic_AI-0891B2?style=flat-square)
 ![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
 
 ### Backend & Frontend Development
 
@@ -129,7 +132,7 @@ A full-stack educational platform offering AI-assisted interview preparation, pe
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 
-### Development & Automation Tools
+### Development, Deployment & Automation Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
@@ -137,6 +140,8 @@ A full-stack educational platform offering AI-assisted interview preparation, pe
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-000000?style=flat-square&logo=render&logoColor=white)
 
 ---
 
